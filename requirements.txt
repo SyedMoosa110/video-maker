@@ -1,0 +1,5 @@
+requests>=2.31.0
+pillow>=10.4.0
+moviepy>=2.0.0
+yt-dlp>=2025.1.0
+openai-whisper>=20240930

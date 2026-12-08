@@ -1,0 +1,35 @@
+# Ignored heavy media, local private brand backups & draft outputs
+raw/clips/*.mp4
+raw/clips/*.webm
+raw/clips/*.mov
+raw/clips/*.mkv
+raw/audio/*.mp3
+raw/audio/*.wav
+raw/audio/*.m4a
+raw/brand/*.png
+raw/brand/*.jpg
+raw/brand/*.jpeg
+raw/brand/*.webp
+raw/brand/*.svg
+raw/_staging/
+export/*.mp4
+export/*.webm
+export/*.mov
+
+# Local private brand backup & temporary draft previews
+_local_private_backup/
+scratch/
+_drafts/
+*.pyc
+__pycache__/
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Keep clean folder scaffolding tracked
+!raw/clips/.gitkeep
+!raw/audio/.gitkeep
+!raw/brand/.gitkeep
+!export/.gitkeep
